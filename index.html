@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'">
+    <meta 
+    http-equiv="X-Content Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'">
+    <title>할일을 하자</title>
+</head>
+<body>
+    <h1>할일 목록입니당.</h1>
+    <h3>✏️📝✍️</h3>
+    <input type="date" id="date">
+    <input type="text" id="title" placeholder="할 일"/>
+    <button id="add">추가</button>
+
+    <h3>하자</h3>
+        <ul id="list1"></ul>
+        <button id="done">완료</button>
+        <button id="del">삭제</button>
+    <h3>다 했어!</h3>
+        <ul id="list2"></ul>
+
+    
+    <script src="renderer.js"></script>
+</body>
+</html>

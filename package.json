@@ -1,0 +1,17 @@
+{
+  "name": "do_ist",
+  "version": "1.0.0",
+  "description": "할일 만들기",
+  "main": "main.js",
+  "scripts": {
+    "start" : "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "pjhjh",
+  "license": "KHU",
+  "type": "commonjs",
+  "devDependencies": {
+    "electron": "^45.7.0"
+  }
+}
