@@ -4,14 +4,20 @@
   "description": "할일 만들기",
   "main": "main.js",
   "scripts": {
-    "start" : "electron .",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "electron .",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dist" : "electron-builder"
+  },
+  "build" : {
+    "appId" : "com.local.todocalendar",
+    "win" : {"target":"nsis", "icon":"icon.png"}
   },
   "keywords": [],
   "author": "pjhjh",
   "license": "KHU",
   "type": "commonjs",
   "devDependencies": {
-    "electron": "^45.7.0"
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0"
   }
 }
